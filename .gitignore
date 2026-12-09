@@ -1,0 +1,6 @@
+# executabilele compilate si fisierele create la rulare
+ex0*/server
+ex0*/client
+a.out
+*.o
+mesaje.txt
