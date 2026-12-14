@@ -1,6 +1,6 @@
 /*
  * Problema 1 - server
- * Serverul de la Capitolul 7, Problema 1, cu socluri.
+ * Serverul de la Capitolul 8, Problema 1, cu socluri.
  */
 
 #include <stdio.h>
