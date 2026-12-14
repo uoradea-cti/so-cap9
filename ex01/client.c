@@ -1,6 +1,6 @@
 /*
  * Problema 1 - client
- * Clientul de la Capitolul 7, Problema 1, cu socluri.
+ * Clientul de la Capitolul 8, Problema 1, cu socluri.
  */
 
 #include <stdio.h>
